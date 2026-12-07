@@ -1,0 +1,16 @@
+Date:
+12/06/2026
+
+Successes:
+- I was able to get the game to successfully build first try.
+- None of the UI broke after building out the game and no further edits were needed to make it functional in a built environment.
+- Getting each UI to handle only itself and loading the next UI needed rather than some central manager or everything handled by the player was easier than expected.
+
+Challenges & Pivots:
+- I don't recall making any pivots during the final sprint on this project. It was fairly smooth sailing throughout the final sprint due to how I chose to recreate the mechanics earlier in the semester.
+- Figuring out how to enable and disable the mouse was confusing for a bit, but I found the right node to get the player controller it needed and after that it just worked.
+
+Scope Reflection:
+- I ended up having more in the final game/project than I thought I would when the semester started.
+  I have two distinct Super abilities while I only planned for one and I wasn't sure I'd end up having player movement in the end,
+  but I think both were worthwhile and important additions to test the modularity of the system I had created.
